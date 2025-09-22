@@ -1,0 +1,43 @@
+.ass{
+   color: turquoise;
+}
+.gg{
+    color: slategrey;
+}
+span{
+    background-color: burlywood;
+    font-weight: bold;
+}
+
+.forth{
+    text-decoration: underline;
+}
+.head{
+    color: rebeccapurple;
+}
+.main{
+    letter-spacing: 5px;
+    color: brown;
+}
+li span{
+    background-color: yellowgreen;
+}
+.contain{
+    color: blue;
+}
+.h{
+    color: blue;
+    font-size: x-small;
+}
+.i{
+    color: blue;
+    font-style: italic;
+
+
+}
+a{
+    background-color: aqua;
+    color: brown;
+    text-decoration: none;
+    font-size: large;
+}
